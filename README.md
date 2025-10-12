@@ -18,6 +18,14 @@
 
 ---
 
+### 🎓 Education  
+
+- **Master of Computer Applications (MCA) – Specialization in AI & ML**  
+  Amity University, 2025  
+  - Focused on **Artificial Intelligence, Machine Learning, and Data Analytics**  
+  - Completed college projects in **AI-based predictive models and ML-driven web applications**
+
+
 
 ### 🌟 Featured Projects  
 
