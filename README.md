@@ -70,9 +70,9 @@
 
 ### 🔗 Connect with Me  
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Zahid%20Haider-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/zahid-haider-b38a3b228/)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Zahid%20Haider-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mdzahidhaider/)  
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0e75b6?style=for-the-badge&logo=githubpages)](https://mdzahidhaider.github.io/)  
-[![Resume](https://img.shields.io/badge/Resume-View-green?style=for-the-badge&logo=googledrive)](https://drive.google.com/file/d/1XE1KNR45aAapIEcC308jLtBsP-7Er3X6/view)  
+[![Resume](https://img.shields.io/badge/Resume-View-green?style=for-the-badge&logo=googledrive)](https://drive.google.com/file/d/1gLE7rCHebia-oCvJO2eOszztWZe8fBq0/view?usp=sharing)  
 [![Email](https://img.shields.io/badge/Email-mdzahidhaider@outlook.com-orange?style=for-the-badge&logo=gmail)](mailto:mdzahidhaider@outlook.com)  
 
 ---
