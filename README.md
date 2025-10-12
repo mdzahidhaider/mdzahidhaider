@@ -52,10 +52,10 @@
 `Angular` • `TypeScript` • `HTML` • `CSS` • `Bootstrap` • `Thymeleaf`  
 
 **Database:**  
-`MySQL` • `PostgreSQL` • `H2`  
+`MySQL` 
 
 **Deployment & Tools:**  
-`Linux` • `Git` • `GitHub` • `Postman` • `Jenkins` • `IntelliJ IDEA` • `Spring Tool Suite` • `VS Code`  
+`Linux` • `Git` • `GitHub` • `Postman` • `Eclipse` • `Spring Tool Suite` • `VS Code`  
 
 ---
 
