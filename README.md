@@ -25,13 +25,13 @@
   A secure platform designed for maintaining and analyzing criminal records across districts.  
   The system provides an **interactive map-based dashboard**, allowing authorized users to click on a district and instantly retrieve detailed criminal profiles and case histories.  
   Built with **Spring Boot, Angular, and MySQL**, it ensures efficient data management, advanced search, and visual reporting to assist in analytical decision-making.  
-  *(Developed for internal law enforcement use — source private due to confidentiality.)*  
+  *(Developed for internal law enforcement use - source private due to confidentiality.)*  
 
 - 🚔 **Police Automation System (PAS)**  
   A comprehensive digital platform enabling **citizen–police interaction** and streamlining routine administrative services.  
   Includes modules for **character certificate generation**, **online complaint submission**, **driver/maid verification**, and more — providing transparency and accessibility for citizens while reducing manual workload for departments.  
   Powered by **Spring Boot, Angular, and MySQL**, the system supports robust authentication and modular expansion.  
-  *(Developed for internal government deployment — source private.)*  
+  *(Developed for internal government deployment - source private.)*  
 
 - 🎓 **Learning Management System (LMS)**  
   A training and personnel management platform for maintaining detailed **education and skill profiles** of staff.  
