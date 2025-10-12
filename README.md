@@ -25,7 +25,7 @@
   - Focused on **Artificial Intelligence, Machine Learning, and Data Analytics**  
   - Completed college projects in **AI-based predictive models and ML-driven web applications**
 
-
+---
 
 ### 🌟 Featured Projects  
 
