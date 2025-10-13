@@ -17,7 +17,7 @@
 
 
 ---
-
+<!--  
 ### 🎓 Education  
 
 - **Master of Computer Applications (MCA) – Specialization in AI & ML**  
@@ -26,6 +26,8 @@
   - Completed college projects in **AI-based predictive models and ML-driven web applications**
 
 ---
+
+-->
 
 ### 🌟 Featured Projects  
 
