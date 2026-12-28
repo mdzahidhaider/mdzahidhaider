@@ -29,7 +29,13 @@
 
 -->
 
-### 🌟 Featured Projects  
+### 🌟 Featured Projects
+
+- 🛒 **Retail Inventory & Automated Billing System (POS)**  
+  A full-stack **multi-shop retail inventory, automated POS billing, and public storefront** platform with a responsive light/dark UI and English/Hindi localization.  
+  Features **JWT authentication**, **dynamic database-driven RBAC** (hierarchical menus & submenus), transactional GST invoicing with automatic stock deduction, revenue analytics, and a live customer catalog.  
+  Built with **Java 17, Spring Boot, Angular, and MySQL 8**, ready to run out of the box with complete documentation and UI screenshots.  
+  *(Public Repository — [View Code](https://github.com/mdzahidhaider/retail-inventory-billing-system) • `v1.0.0`)*
 
 - 🧠 **Integrated Criminal Monitoring System (ICMS)**  
   A secure platform designed for maintaining and analyzing criminal records across districts.  
@@ -47,7 +53,7 @@
   A training and personnel management platform for maintaining detailed **education and skill profiles** of staff.  
   It enables administrators to **assign courses**, track progress, and analyze readiness for transfers or special deployments based on qualifications.  
   Implemented using **Spring Boot, React, and MySQL**, focusing on scalability, role-based access, and data-driven insights.  
-  *(Under active development.)*  
+  *(Under active development.)*
 
 
 
